@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Turismo en Nicaragua</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f0f9f4;
+            color: #1e3d2e;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #006847, #00a859);
+            color: white;
+            padding: 2rem 1rem;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            margin-top: 0.5rem;
+        }
+
+        nav {
+            background: #004d33;
+            padding: 0.8rem;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 1rem;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #fdd835;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        h2 {
+            color: #006847;
+            border-bottom: 3px solid #00a859;
+            padding-bottom: 0.3rem;
+            margin-bottom: 1.5rem;
+            font-size: 2rem;
+        }
+
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+
+        .card {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            overflow: hidden;
+            transition: transform 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 1rem;
+        }
+
+        .card-content h3 {
+            color: #004d33;
+            margin-bottom: 0.5rem;
+        }
+
+        .card-content p {
+            font-size: 0.95rem;
+            color: #333;
+        }
+
+        .flora-fauna {
+            background: #e8f5e9;
+            padding: 2rem;
+            border-radius: 12px;
+            margin-top: 2rem;
+        }
+
+        .flora-fauna h2 {
+            border-bottom-color: #2e7d32;
+        }
+
+        .flora-fauna p {
+            margin-bottom: 1rem;
+        }
+
+        .flora-fauna ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .flora-fauna ul li {
+            background: white;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            font-weight: bold;
+        }
+
+        footer {
+            background: #004d33;
+            color: white;
+            text-align: center;
+            padding: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .placeholder-img {
+            background: linear-gradient(135deg, #a5d6a7, #81c784);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 2rem;
+            height: 180px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🌿 Nicaragua Turística</h1>
+        <p>Descubre la magia de lagos, volcanes y bosques</p>
+    </header>
+
+    <nav>
+        <a href="#departamentos">Departamentos</a>
+        <a href="#lugares">Lugares Turísticos</a>
+        <a href="#flora-fauna">Flora y Fauna</a>
+    </nav>
+
+    <div class="container">
+        <section id="departamentos">
+            <h2>🏛️ Departamentos de Nicaragua</h2>
+            <p>Nicaragua está dividida en 15 departamentos y 2 regiones autónomas. Aquí algunos de los más visitados:</p>
+            <div class="card-grid">
+                <div class="card">
+                    <div class="placeholder-img">🇳🇮 Managua</div>
+                    <div class="card-content">
+                        <h3>Managua</h3>
+                        <p>Capital del país. Alberga la Laguna de Tiscapa, Puerto Salvador Allende y el Malecón.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="placeholder-img">🌋 León</div>
+                    <div class="card-content">
+                        <h3>León</h3>
+                        <p>Ciudad universitaria y colonial. Volcán Cerro Negro, Catedral de León, playas de Poneloya.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="placeholder-img">🏝️ Granada</div>
+                    <div class="card-content">
+                        <h3>Granada</h3>
+                        <p>Ciudad colonial a orillas del Lago Cocibolca. Isletas de Granada, Mombacho, Calzada.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="placeholder-img">🌊 Rivas</div>
+                    <div class="card-content">
+                        <h3>Rivas</h3>
+                        <p>Dueño de la belleza del Lago Cocibolca y la Isla de Ometepe (volcanes Concepción y Maderas).</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="placeholder-img">⛰️ Matagalpa</div>
+                    <div class="card-content">
+                        <h3>Matagalpa</h3>
+                        <p>Tierras altas de café y neblina. Reserva de Cerro Apante, Selva Negra.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="placeholder-img">🌴 Bluefields</div>
+                    <div class="card-content">
+                        <h3>Región Autónoma del Caribe Sur</h3>
+                        <p>Bluefields, Corn Island, Pearl Lagoon. Cultura afrocaribeña y arrecifes.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="lugares" style="margin-top: 3rem;">
+            <h2>📍 Lugares Turísticos Populares</h2>
+            <div class="card-grid">
+                <div class="card">
+                    <div class="placeholder-img">🏝️ Corn Island</div>
+                    <div class="card-content">
+                        <h3>Corn Island (Little Corn)</h3>
+                        <p>Playas de arena blanca, aguas cristalinas, buceo y snorkel.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="placeholder-img">🌋 Volcán Masaya</div>
+                    <div class="card-content">
+                        <h3>Volcán Masaya</h3>
+                        <p>Parque Nacional con cráter activo, senderos y vista nocturna del magma.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="placeholder-img">🏝️ Ometepe</div>
+                    <div class="card-content">
+                        <h3>Isla de Ometepe</h3>
+                        <p>Dos volcanes unidos por un istmo. Reservas naturales, aguas termales y petroglifos.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="placeholder-img">🌳 Reserva Bosawás</div>
+                    <div class="card-content">
+                        <h3>Reserva de la Biósfera Bosawás</h3>
+                        <p>Una de las selvas más grandes de América Central, rica en biodiversidad.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="flora-fauna" class="flora-fauna">
+            <h2>🌸 Flora y Fauna</h2>
+            <p>Nicaragua posee una enorme diversidad biológica. Sus ecosistemas van desde selvas tropicales hasta arrecifes coralinos.</p>
+            <h3>Flora representativa</h3>
+            <ul>
+                <li>🌴 Árbol de Guanacaste (árbol nacional)</li>
+                <li>🌸 Sacuanjoche (flor nacional)</li>
+                <li>🌿 Caoba</li>
+                <li>🌲 Pino (en montañas del norte)</li>
+                <li>🌺 Orquídeas (más de 600 especies)</li>
+            </ul>
+            <h3 style="margin-top: 1.5rem;">Fauna representativa</h3>
+            <ul>
+                <li>🦜 Guacamaya roja</li>
+                <li>🐆 Jaguar</li>
+                <li>🐒 Mono congo</li>
+                <li>🐢 Tortugas marinas (en Playas del Sur)</li>
+                <li>🦩 Garzas, pumas, perezosos, delfines</li>
+            </ul>
+            <p style="margin-top: 1rem;">Los parques nacionales y reservas protegen estas especies. ¡Anímate a conocerlas!</p>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Nicaragua Turística — Creado para inspirar tu próximo viaje.</p>
+    </footer>
+</body>
+</html>
